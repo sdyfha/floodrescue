@@ -1,5 +1,3 @@
-# GG1和PO1放一起运行，用于小算例。
-
 import math
 import random
 import numpy as np
